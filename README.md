@@ -67,7 +67,7 @@ Form dibiarkan kosong. Tombol dan pilihan dibuat otomatis saat macro dijalankan.
 ## Catatan
 
 - Halaman aktif otomatis diubah menjadi 325 × 485 mm.
-- Untuk **Tambah Bleed Saja** dan **Garis Potong Saja**, setiap desain harus sudah di-Group.
+- Untuk **Tambah Bleed Saja** dan **Garis Potong Saja**, setiap desain harus sudah di-UnGroup.
 - Bleed dibatasi setengah dari jarak antar desain pada auto layout.
 - Bleed memperbesar ukuran file karena desain diduplikat.
 - Coba dulu di file salinan sebelum dipakai untuk produksi.
